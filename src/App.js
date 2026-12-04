@@ -4,7 +4,7 @@ import TaskForm from './components/TaskForm';
 import TaskList from './components/TaskList';
 import './App.css';
 
-const API = 'http://localhost:3001/tasks';
+const API = 'https://bloomplan-api.onrender.com/tasks';
 
 function App() {
   const [tasks, setTasks] = useState([]);
