@@ -1,0 +1,32 @@
+{
+  "tasks": [
+    {
+      "id": 1,
+      "title": "Підготувати лабораторну роботу",
+      "category": "Навчання",
+      "date": "2026-12-05",
+      "completed": false
+    },
+    {
+      "id": 2,
+      "title": "Прочитати книгу",
+      "category": "Особисте",
+      "date": "2026-12-06",
+      "completed": false
+    },
+    {
+      "id": 3,
+      "title": "Зробити презентацію",
+      "category": "Навчання",
+      "date": "2026-12-07",
+      "completed": false
+    },
+    {
+      "id": 4,
+      "title": "Купити подарунок",
+      "category": "Покупки",
+      "date": "2026-12-08",
+      "completed": false
+    }
+  ]
+}
